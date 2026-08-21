@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="pl-PL">
+<head>
+  <meta charset="utf-8">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sklep NOVOL • lakiery, kosmetyka i systemy naprawcze</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div class="topbar">
+    <p>Zamów do 12:00 – wyślemy paczkę tego samego dnia!&nbsp; |&nbsp; <a href="https://shop.novol.com/nowosci/">Zobacz nowości!</a>&nbsp; |&nbsp; Darmowa dostawa od 50zł!</p>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-main">
+      <a href="https://shop.novol.com/" class="logo" aria-label="NOVOL">
+        <img src="assets/logo.svg" alt="NOVOL" width="169" height="72">
+      </a>
+
+      <form class="search" role="search" action="https://shop.novol.com/" method="get" autocomplete="off">
+        <label>
+          <span class="sr-only">Szukaj produktu</span>
+          <input type="search" name="s" placeholder="Szukaj produktu" autocomplete="off" spellcheck="false">
+        </label>
+        <button type="submit" class="search-submit" aria-label="Szukaj">
+          <span class="icon icon-search"></span>
+        </button>
+      </form>
+
+      <div class="header-actions">
+        <button class="icon-btn header-search-mobile" type="button" data-open="search" aria-label="Szukaj">
+          <span class="icon icon-search"></span>
+        </button>
+
+        <a href="https://shop.novol.com/ulubione/" class="icon-btn header-fav-mobile" aria-label="Ulubione">
+          <span class="icon icon-heart"></span>
+        </a>
+        <a href="https://shop.novol.com/ulubione/" class="action-link action-fav">
+          Ulubione
+          <span class="icon icon-heart"></span>
+        </a>
+
+        <div class="cart-wrap">
+          <a href="https://shop.novol.com/koszyk/" class="icon-btn header-cart-mobile" aria-label="Koszyk">
+            <span class="icon icon-cart"></span>
+          </a>
+          <a href="https://shop.novol.com/koszyk/" class="action-link action-cart">
+            Koszyk
+            <span class="icon icon-cart"></span>
+          </a>
+          <span class="cart-badge">0</span>
+        </div>
+
+        <a href="https://shop.novol.com/moje-konto/" class="action-login">
+          Zaloguj się
+          <span class="icon icon-user"></span>
+        </a>
+        <button class="icon-btn header-user-mobile" type="button" data-open="account" aria-label="Moje konto">
+          <span class="icon icon-user"></span>
+        </button>
+        <button class="icon-btn header-menu-mobile" type="button" data-open="menu" aria-label="Menu">
+          <span class="icon icon-menu"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="container">
+      <nav class="desktop-nav" aria-label="Główne">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="https://shop.novol.com/produkty" class="nav-link">
+              Marki
+              <span class="icon icon-chevron"></span>
+            </a>
+            <div class="mega">
+              <ul class="mega-list container">
+                <li><a href="https://shop.novol.com/produkty/?brand=carever" class="hover-bold">CAREVER</a></li>
+                <li><a href="https://shop.novol.com/produkty/?brand=volno" class="hover-bold">VOLNO</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a href="https://shop.novol.com/produkty/" class="nav-link">
+              Kategorie produktów
+              <span class="icon icon-chevron"></span>
+            </a>
+            <div class="mega">
+              <ul class="mega-list container">
+                <li><span class="cat-bar is-blue"></span><a href="https://shop.novol.com/produkty/kosmetyka/" class="hover-bold">Kosmetyka</a></li>
+                <li><span class="cat-bar is-red"></span><a href="https://shop.novol.com/produkty/lakiernictwo/" class="hover-bold">Lakiernictwo</a></li>
+                <li><span class="cat-bar is-gold"></span><a href="https://shop.novol.com/produkty/mechanika/" class="hover-bold">Mechanika</a></li>
+                <li><span class="cat-bar is-green"></span><a href="https://shop.novol.com/produkty/ochrona/" class="hover-bold">Ochrona</a></li>
+                <li><span class="cat-bar is-black"></span><a href="https://shop.novol.com/produkty/odziez-i-akcesoria/" class="hover-bold">Odzież i dodatki</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="nav-item"><a href="https://shop.novol.com/promocje/" class="nav-link">Promocje</a></li>
+          <li class="nav-item"><a href="https://shop.novol.com/nowosci/" class="nav-link">Nowości</a></li>
+          <li class="nav-item"><a href="https://shop.novol.com/zestawy/" class="nav-link">Zestawy</a></li>
+          <li class="nav-item"><a href="https://shop.novol.com/bestsellery/" class="nav-link">Bestsellery</a></li>
+          <li class="nav-item"><a href="https://shop.novol.com/blog" class="nav-link">Blog</a></li>
+          <li class="nav-item">
+            <a href="https://shop.novol.com/faq" class="nav-link">
+              FAQ
+              <span class="icon icon-chevron"></span>
+            </a>
+            <div class="mega">
+              <ul class="mega-list container">
+                <li><a href="https://shop.novol.com/faq-zwroty-i-reklamacje/" class="hover-bold">Zwroty i reklamacje</a></li>
+                <li><a href="https://shop.novol.com/faq-zamowienia/" class="hover-bold">Zamówienia</a></li>
+              </ul>
+            </div>
+          </li>
+          <li class="nav-item"><a href="https://shop.novol.com/kontakt/" class="nav-link">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="search-backdrop" data-close="search"></div>
+  <div class="search-popup" id="searchPopup">
+    <div class="search-popup-inner">
+      <form role="search" action="https://shop.novol.com/" method="get" autocomplete="off">
+        <label>
+          <span class="sr-only">Szukaj produktu</span>
+          <input id="popupSearch" type="search" name="s" placeholder="Szukaj produktu" autocomplete="off" spellcheck="false">
+        </label>
+        <button type="submit" class="search-popup-submit" aria-label="Szukaj">
+          <span class="icon icon-search"></span>
+        </button>
+      </form>
+      <button type="button" class="search-popup-close" data-close="search" aria-label="Zamknij">
+        <span class="icon icon-close"></span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="drawer" id="mobileMenu" aria-label="Menu">
+    <button type="button" class="drawer-close" data-close="menu" aria-label="Zamknij">
+      <span class="icon icon-close"></span>
+    </button>
+    <ul class="drawer-list">
+      <li class="drawer-item">
+        <button type="button" class="drawer-parent">Marki <span class="icon icon-chevron"></span></button>
+        <ul class="drawer-sub">
+          <li><a href="https://shop.novol.com/produkty/?brand=carever">CAREVER</a></li>
+          <li><a href="https://shop.novol.com/produkty/?brand=volno">VOLNO</a></li>
+        </ul>
+      </li>
+      <li class="drawer-item">
+        <button type="button" class="drawer-parent">Kategorie produktów <span class="icon icon-chevron"></span></button>
+        <ul class="drawer-sub">
+          <li><a href="https://shop.novol.com/produkty/kosmetyka/"><span class="cat-bar is-blue"></span> Kosmetyka</a></li>
+          <li><a href="https://shop.novol.com/produkty/lakiernictwo/"><span class="cat-bar is-red"></span> Lakiernictwo</a></li>
+          <li><a href="https://shop.novol.com/produkty/mechanika/"><span class="cat-bar is-gold"></span> Mechanika</a></li>
+          <li><a href="https://shop.novol.com/produkty/ochrona/"><span class="cat-bar is-green"></span> Ochrona</a></li>
+          <li><a href="https://shop.novol.com/produkty/odziez-i-akcesoria/"><span class="cat-bar is-black"></span> Odzież i dodatki</a></li>
+        </ul>
+      </li>
+      <li><a href="https://shop.novol.com/promocje/">Promocje</a></li>
+      <li><a href="https://shop.novol.com/nowosci/">Nowości</a></li>
+      <li><a href="https://shop.novol.com/zestawy/">Zestawy</a></li>
+      <li><a href="https://shop.novol.com/bestsellery/">Bestsellery</a></li>
+      <li><a href="https://shop.novol.com/blog">Blog</a></li>
+      <li class="drawer-item">
+        <button type="button" class="drawer-parent">FAQ <span class="icon icon-chevron"></span></button>
+        <ul class="drawer-sub">
+          <li><a href="https://shop.novol.com/faq-zwroty-i-reklamacje/">Zwroty i reklamacje</a></li>
+          <li><a href="https://shop.novol.com/faq-zamowienia/">Zamówienia</a></li>
+        </ul>
+      </li>
+      <li><a href="https://shop.novol.com/kontakt/">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <aside class="drawer" id="accountMenu" aria-label="Panel klienta">
+    <button type="button" class="drawer-close" data-close="account" aria-label="Zamknij">
+      <span class="icon icon-close"></span>
+    </button>
+    <div class="account-panel">
+      <a href="https://shop.novol.com/moje-konto/" class="btn btn-outline-red">Zaloguj się</a>
+      <div class="account-or">
+        <span></span>
+        <span>Nie masz konta?</span>
+        <span></span>
+      </div>
+      <a href="https://shop.novol.com/moje-konto/?register=true" class="btn btn-outline-dark">Załóż konto</a>
+      <ul class="account-benefits">
+        <li><span class="icon icon-sm icon-check"></span> Szybsze zakupy i dostęp do listy ulubionych</li>
+        <li><span class="icon icon-sm icon-check"></span> Możliwość zapisania wielu adresów</li>
+        <li><span class="icon icon-sm icon-check"></span> Śledzenie zamówień i ich historii</li>
+      </ul>
+    </div>
+  </aside>
+
+  <main class="page-main" id="main">
+    <section class="hero-slider" data-hero-slider aria-roledescription="carousel" aria-label="Baner główny">
+      <article class="hero-slide is-active" data-hero-slide>
+        <div class="hero-media">
+          <img src="assets/hero-slide.png" alt="Przygotuj auto na jesień">
+        </div>
+        <div class="container">
+          <div class="hero-copy">
+            <h1>Przygotuj auto na jesień!</h1>
+            <a href="https://shop.novol.com/promocje/" class="hero-cta">
+              Zobacz promocje!
+              <span class="icon icon-arrow"></span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="hero-slide" data-hero-slide data-video-slide>
+        <div class="hero-media">
+          <video
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="assets/hero-video-poster.jpg"
+            disablepictureinpicture
+            controlslist="nodownload nofullscreen noremoteplayback"
+            aria-label="Film premierowy CAREVER"
+          >
+            <source src="https://shop.novol.com/app/uploads/2026/01/Film-premierowy-CAREVER-1920x500-web-.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="container">
+          <div class="hero-copy">
+            <a href="https://shop.novol.com/produkty/" class="hero-cta">
+              Zobacz produkty!
+              <span class="icon icon-arrow"></span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="hero-slide" data-hero-slide data-youtube-slide>
+        <div class="hero-media hero-media--youtube">
+          <div id="hero-youtube"></div>
+          <div class="youtube-shield" aria-hidden="true"></div>
+        </div>
+      </article>
+
+      <div class="container hero-controls">
+        <button type="button" class="hero-nav" data-hero-prev aria-label="Poprzedni slajd">
+          <span class="icon icon-chevron-left"></span>
+        </button>
+        <div class="hero-dots" data-hero-dots>
+          <button type="button" class="is-active" aria-label="Slajd 1"></button>
+          <button type="button" aria-label="Slajd 2"></button>
+          <button type="button" aria-label="Slajd 3"></button>
+        </div>
+        <button type="button" class="hero-nav" data-hero-next aria-label="Następny slajd">
+          <span class="icon icon-chevron-right"></span>
+        </button>
+      </div>
+    </section>
+    <div class="kategorie-produktow" aria-hidden="true"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-logo-mobile">
+        <a href="https://shop.novol.com/">
+          <img src="assets/logo.svg" alt="NOVOL logo" width="101" height="40">
+        </a>
+      </div>
+
+      <div class="footer-brand">
+        <a href="https://shop.novol.com/">
+          <img src="assets/logo.svg" alt="NOVOL logo" width="101" height="40">
+        </a>
+        <div>
+          <div class="footer-social-label">Bądźmy razem:</div>
+          <div class="socials">
+            <a href="https://www.facebook.com/novolPL/" aria-label="Facebook"><img src="assets/facebook.svg" alt="" width="24" height="24"></a>
+            <a href="https://www.linkedin.com/company/novol-sp-z-o-o-/" aria-label="LinkedIn"><img src="assets/linkedin.svg" alt="" width="24" height="24"></a>
+            <a href="https://www.instagram.com/novolpl/?hl=pl" aria-label="Instagram"><img src="assets/instagram.svg" alt="" width="24" height="24"></a>
+            <a href="https://www.tiktok.com/@novolpl" aria-label="TikTok"><img src="assets/tiktok.svg" alt="" width="24" height="24"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h2>O nas</h2>
+          <ul>
+            <li><a href="https://shop.novol.com/kontakt/" class="hover-bold">Kontakt</a></li>
+            <li><a href="https://shop.novol.com/o-nas/" class="hover-bold">O marce</a></li>
+            <li><a href="https://shop.novol.com/faq" class="hover-bold">FAQ</a></li>
+            <li><a href="https://shop.novol.com/blog" class="hover-bold">Blog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Kategorie produków</h2>
+          <ul>
+            <li><a href="https://shop.novol.com/produkty/kosmetyka/" class="hover-bold">Kosmetyka</a></li>
+            <li><a href="https://shop.novol.com/produkty/lakiernictwo/" class="hover-bold">Lakiernictwo</a></li>
+            <li><a href="https://shop.novol.com/produkty/odziez-i-akcesoria/" class="hover-bold">Odzież i dodatki</a></li>
+            <li><a href="https://shop.novol.com/produkty/ochrona/" class="hover-bold">Ochrona</a></li>
+            <li><a href="https://shop.novol.com/produkty/mechanika/" class="hover-bold">Mechanika</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Sklep on-line</h2>
+          <ul>
+            <li><a href="https://shop.novol.com/regulamin/" class="hover-bold">Regulamin sklepu</a></li>
+            <li><a href="https://shop.novol.com/zwroty-i-reklamacje/" class="hover-bold">Zwroty i reklamacje</a></li>
+            <li><a href="https://shop.novol.com/regulaminy-promocji/" class="hover-bold">Regulaminy promocji</a></li>
+            <li><a href="https://shop.novol.com/sposoby-platnosci/" class="hover-bold">Sposoby płatności</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h2>Moje konto</h2>
+          <ul>
+            <li><a href="https://shop.novol.com/moje-konto?register=true" class="hover-bold">Rejestracja</a></li>
+            <li><a href="https://shop.novol.com/moje-konto" class="hover-bold">Logowanie</a></li>
+            <li><a href="https://shop.novol.com/moje-konto/edit-account/" class="hover-bold">Ustawienia konta</a></li>
+            <li><a href="https://shop.novol.com/moje-konto/orders/" class="hover-bold">Moje zamówienia</a></li>
+            <li><a href="https://shop.novol.com/koszyk/" class="hover-bold">Koszyk</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="footer-legal-desktop">
+        NOVOL Sp. z o.o. zarejestrowana w Sądzie Rejonowym w Poznaniu - Nowe Miasto i Wilda, VIII Wydział Gospodarczy
+        <br>
+        KRS 0000011198 / NIP: 7830001311 / Kapitał zakładowy: 530 860 PLN / Numer rejestrowy – 000024104
+      </div>
+      <div class="footer-social-mobile">
+        <div>Bądźmy razem:</div>
+        <div class="socials">
+          <a href="https://www.facebook.com/novolPL/" aria-label="Facebook"><img src="assets/facebook.svg" alt="" width="24" height="24"></a>
+          <a href="https://www.linkedin.com/company/novol-sp-z-o-o-/" aria-label="LinkedIn"><img src="assets/linkedin.svg" alt="" width="24" height="24"></a>
+          <a href="https://www.instagram.com/novolpl/?hl=pl" aria-label="Instagram"><img src="assets/instagram.svg" alt="" width="24" height="24"></a>
+          <a href="https://www.tiktok.com/@novolpl" aria-label="TikTok"><img src="assets/tiktok.svg" alt="" width="24" height="24"></a>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <div>Copyright © 2025 <a href="https://novol.com/" target="_blank" rel="noopener" class="hover-bold">NOVOL</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Nawigacja mobilna">
+    <div class="bottom-nav-inner">
+      <a href="https://shop.novol.com/">
+        <span class="icon icon-home"></span>
+        Główna
+      </a>
+      <button type="button" data-open="search">
+        <span class="icon icon-search"></span>
+        Szukaj
+      </button>
+      <a href="https://shop.novol.com/koszyk/">
+        <span class="icon icon-cart"></span>
+        <span class="cart-badge">0</span>
+        Koszyk
+      </a>
+      <button type="button" data-open="account">
+        <span class="icon icon-user"></span>
+        Moje konto
+      </button>
+      <button type="button" data-open="menu">
+        <span class="icon icon-menu"></span>
+        Menu
+      </button>
+    </div>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
